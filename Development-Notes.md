@@ -52,7 +52,7 @@ I've also gone ahead to create the nested routes `/recs/profile` will show the d
 
 ![Navigation](https://raw.github.com/ngyv/tender/master/screenshot/3%20-%20Navigation.png "Navigation")
 
-Ah, slightly better styling (I realized coffee meets bagel it looked). 
+Ah, slightly better styling (I realized how alike it looked with another *cough*coffeemeetsbaged*cough* app). 
 
 This is mostly styling but one thing I wanna mention is the ability to have `classNames` on components i.e. `/components/navigation-header.js` will allow us to attach the class to the container class. This along with `tagName` will give you something very close to having Fragments.
 
