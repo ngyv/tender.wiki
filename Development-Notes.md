@@ -43,12 +43,20 @@ Anyway, ensure the `store` fetches from the right endpoint, we can override the 
 
 ⚠️ it's `buildURL` not `buildUrl` like I so carelessly did the first time around 😅 
 
-You can read more about the [RESTAdapter](https://emberjs.com/api/ember-data/release/classes/DS.RESTAdapter "RESTAdapter the best adapter") and the other kinds of adapters on Ember Data [here](https://emberjs.com/api/ember-data/release/modules/ember-data "Ember Data API")
+You can read more about the [RESTAdapter](https://emberjs.com/api/ember-data/release/classes/DS.RESTAdapter "RESTAdapter the best adapter") and the other kinds of adapters on Ember Data [here](https://emberjs.com/api/ember-data/release/modules/ember-data "Ember Data API").
+
+I've also gone ahead to create the nested routes `/recs/profile` will show the detail of the current profile and `likes` (kinda redundant without the messaging but I'll copy pasta for now and figure it out later) along with `likes/profile`.
 
 ### Navigation 
 ([commit](https://github.com/ngyv/tender/commit/6a5e1910193d92ad5103ef2cac638629f28f8022))
 
 ![Navigation](https://raw.github.com/ngyv/tender/master/screenshot/3%20-%20Navigation.png "Navigation")
+
+Ah, slightly better styling (I realized coffee meets bagel it looked). 
+
+This is mostly styling but one thing I wanna mention is the ability to have `classNames` on components i.e. `/components/navigation-header.js` will allow us to attach the class to the container class. This along with `tagName` will give you something very close to having Fragments.
+
+Another interesting thing I didn't use here is `classNameBindings` and `attributesBindings` which you can read more about on the [ guides 🔌 ](https://guides.emberjs.com/release/components/customizing-a-components-element/ "Customizing a component element in Ember").
 
 ### Saved profiles 
 ([commit](https://github.com/ngyv/tender/commit/446b37958f3bb1023d2908ea49bd9d595b9a038d))
