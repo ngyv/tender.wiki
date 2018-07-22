@@ -35,7 +35,7 @@ The goal is to figure out how we should componentize the views without worrying 
 
 ![Match swipe](https://raw.github.com/ngyv/tender/master/screenshot/2%20-%20Match%20swipe.png "Match swipe")
 
-Now, we worry about the routes. If you see the url, it's now `/recs` which is a new route that we've declared to show all the recommendations / profiles. What I did was I stubbed some results that I fetched from [github explorer](https://developer.github.com/v4/explorer/).
+Now, we worry about the routes. If you see the url, it's now `/recs` which is a new route that we've declared to show all the recommendations / profiles. What I did was I stubbed some results that I fetched from [github explorer](https://developer.github.com/v4/explorer/ "Dora should be on the page").
 
 We also need an adapter for the route because this is straying away from the ember rest convention where the routes will request from `/${pluralize(routeName)}` and as I mentioned, naming affects everything so, route name will also be the model name and the generated controller (which you can choose to override), etc... you get the point. Oh, yes. We can just generate the adapter called `profile` since we're only applying to this one model. Alternatively, we can have a more generically named adapter with the custom urls and extend from that generic adapter for each model.
 
