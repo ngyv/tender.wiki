@@ -26,10 +26,24 @@ ember generate route route-name
 
 ![Initial layout](https://raw.github.com/ngyv/tender/master/screenshot/1%20-%20Initial%20layout.png "Initial layout")
 
+Here we have two main sections - `left-navigation` and `matches-content` (as you may or may not know, tinder has messages displayed on the right but since github removed private messaging functionality, we're not gonna worry about that for now).
+
+The goal is to figure out how we should componentize the views without worrying about the routes.
+
 ### Match swipe 
 ([commit](https://github.com/ngyv/tender/commit/613c5b9ea732ecc8df9a38194605fa19e346a879))
 
 ![Match swipe](https://raw.github.com/ngyv/tender/master/screenshot/2%20-%20Match%20swipe.png "Match swipe")
+
+Now, we worry about the routes. If you see the url, it's now `/recs` which is a new route that we've declared to show all the recommendations / profiles. What I did was I stubbed some results that I fetched from [github explorer](https://developer.github.com/v4/explorer/).
+
+We also need an adapter for the route because this is straying away from the ember rest convention where the routes will request from `/${pluralize(routeName)}` and as I mentioned, naming affects everything so, route name will also be the model name and the generated controller (which you can choose to override), etc... you get the point. Oh, yes. We can just generate the adapter called `profile` since we're only applying to this one model. Alternatively, we can have a more generically named adapter with the custom urls and extend from that generic adapter for each model.
+
+Anyway, ensure the `store` fetches from the right endpoint, we can override the `buildURL` method to return the url (`/db/profiles.json` in this case).
+
+⚠️ it's `buildURL` not `buildUrl` like I so carelessly did the first time around 😅 
+
+You can read more about the [RESTAdapter](https://emberjs.com/api/ember-data/release/classes/DS.RESTAdapter "RESTAdapter the best adapter") and the other kinds of adapters on Ember Data [here](https://emberjs.com/api/ember-data/release/modules/ember-data "Ember Data API")
 
 ### Navigation 
 ([commit](https://github.com/ngyv/tender/commit/6a5e1910193d92ad5103ef2cac638629f28f8022))
@@ -41,3 +55,4 @@ ember generate route route-name
 
 ![Saved profiles](https://raw.github.com/ngyv/tender/master/screenshot/4%20-%20Saved%20profiles.png "Saved profiles")
 
+So, at this point you'd notice that the order of the saved contacts are dependant on the order of `profiles` loaded from the json file we stubbed. This is not really an expected behaviour and we should really fix that.
