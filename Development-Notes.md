@@ -77,3 +77,11 @@ Here we made our first really reusable component `svg-icon` which wraps the `svg
 I generally use the `.js` to declare the expected properties and what it does. 
 
 💁 If you take a look at the `svg-icon.hbs` file, we used a couple more template helpers like `concat`, `if`, `else`, and `yield`. This is just a taste of how powerful Ember is right out of the box. ⚡️ 
+
+### Animate via css
+([commit](https://github.com/ngyv/tender/commit/11c72916f04d1fbc91af7021b0073b0333d4df37))
+
+![Animate swipes](https://raw.github.com/ngyv/tender/master/screenshot/6%20-%20Animate%20swipe.gif "Animate swipes")
+
+The simple animation is brought to you by some css, `classNameBindings`, and Ember's run loop. The `later` function is very similar to `setTimeout` and it's even noted in the Ember docs
+> You should use this method whenever you need to run some action after a period of time instead of using setTimeout(). This method will ensure that items that expire during the same script execution cycle all execute together, which is often more efficient than using a real setTimeout. - [source](https://www.emberjs.com/api/ember/3.2/functions/@ember%2Frunloop/later)
