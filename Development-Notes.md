@@ -76,4 +76,4 @@ Here we made our first really reusable component `svg-icon` which wraps the `svg
 
 I generally use the `.js` to declare the expected properties and what it does. 
 
-If you take a look at the `svg-icon.hbs` file, we used a couple more template helpers like `concat`, `if`, `else`, and `yield`. This is just a taste of how powerful Ember is right out of the box.
+If you take a look at the `svg-icon.hbs` file, we used a couple more template helpers like `concat`, `if`, `else`, and `yield`. This is just a taste of how powerful Ember is right out of the box. ⚡️ 
