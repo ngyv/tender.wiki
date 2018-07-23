@@ -65,7 +65,7 @@ Another interesting thing I didn't use here is `classNameBindings` and `attribut
 
 So, at this point you'd notice that the order of the saved contacts are dependant on the order of `profiles` loaded from the json file we stubbed. This is not really an expected behaviour and we should really fix that.
 
-If you look at `navigation-content.hbs`, we used a nifty template helper to iterate all the saved profiles `each`.
+💁  If you look at `navigation-content.hbs`, we used a nifty template helper to iterate all the saved profiles `each`.
 
 ### Match instructions
 ([commit](https://github.com/ngyv/tender/commit/22c15595c8fef18cb76762e102ce5b0385d3eba7))
@@ -76,4 +76,4 @@ Here we made our first really reusable component `svg-icon` which wraps the `svg
 
 I generally use the `.js` to declare the expected properties and what it does. 
 
-If you take a look at the `svg-icon.hbs` file, we used a couple more template helpers like `concat`, `if`, `else`, and `yield`. This is just a taste of how powerful Ember is right out of the box. ⚡️ 
+💁 If you take a look at the `svg-icon.hbs` file, we used a couple more template helpers like `concat`, `if`, `else`, and `yield`. This is just a taste of how powerful Ember is right out of the box. ⚡️ 
