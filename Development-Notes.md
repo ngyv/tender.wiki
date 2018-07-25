@@ -85,3 +85,9 @@ I generally use the `.js` to declare the expected properties and what it does.
 
 The simple animation is brought to you by some css, `classNameBindings`, and Ember's run loop. The `later` function is very similar to `setTimeout` and it's even noted in the Ember docs
 > You should use this method whenever you need to run some action after a period of time instead of using setTimeout(). This method will ensure that items that expire during the same script execution cycle all execute together, which is often more efficient than using a real setTimeout. - [source](https://www.emberjs.com/api/ember/3.2/functions/@ember%2Frunloop/later)
+
+### Animate with icon blocks
+([commit](https://github.com/ngyv/tender/commit/53e399b666f0fb7d2d450c15099c0ad76d8e531e))
+
+![Animate with icon blocks](https://raw.github.com/ngyv/tender/master/screenshot/7%20-%20Animate%20with%20icon%20block.gif "Animate with icon blocks")
+
