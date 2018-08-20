@@ -91,3 +91,9 @@ The simple animation is brought to you by some css, `classNameBindings`, and Emb
 
 ![Animate with icon blocks](https://raw.github.com/ngyv/tender/master/screenshot/7%20-%20Animate%20with%20icon%20block.gif "Animate with icon blocks")
 
+
+Other concepts that might've been missed:
+- initializers
+- RESTAdapters
+- RESTSerializers
+- tests
