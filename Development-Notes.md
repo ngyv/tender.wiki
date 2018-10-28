@@ -93,7 +93,7 @@ The simple animation is brought to you by some css, `classNameBindings`, and Emb
 
 
 Other concepts that might've been missed:
+- services
 - initializers
-- RESTAdapters
 - RESTSerializers
 - tests
